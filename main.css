@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: black;
+  font-family: "Nova Square" sans-serif;
+  color: white;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 250px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navhead {
+  background: url(./images/background\ \(3\).png) no-repeat center center/cover;
+  width: 100%;
+  height: 1031px;
+}
+
+a {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  text-decoration: none;
+  color: white;
+}
+
+h4 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 21px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+}
+
+h5 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 14px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+}
+
+button {
+  width: 152.8600006104px;
+  height: 47.75px;
+  border-radius: 46px;
+  background-color: rgb(20, 0, 255);
+  border: none;
+  color: white;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 181px;
+  line-height: 181px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+  font-style: Bold;
+  text-align: center;
+  font-style: italic;
+}
+
+h3 {
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 40px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee .track {
+  display: flex;
+  width: -moz-max-content;
+  width: max-content;
+  animation: scroll 15s linear infinite;
+}
+
+.marquee .track img {
+  width: 100%;
+  max-width: 1200px;
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-800px);
+  }
+}
+#car {
+  position: absolute;
+  top: 135px;
+  left: 20%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 100px 250px;
+  background-color: rgb(1, 2, 24);
+}
+.cards .card {
+  min-width: 333px;
+  height: 433px;
+  border-radius: 16px;
+  background-color: black;
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px;
+}
+.cards .card h3 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+}
+.cards .card .cmids {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}/*# sourceMappingURL=main.css.map */

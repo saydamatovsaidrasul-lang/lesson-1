@@ -1,0 +1,130 @@
+$btn: rgba(20, 0, 255, 1);
+$card: rgba(1, 2, 24, 1);
+$foot: rgba(0, 3, 18, 1);
+@mixin flex($ai, $jc, $gap) {
+  display: flex;
+  align-items: $ai;
+  justify-content: $jc;
+  gap: $gap;
+}
+@mixin grid($fr, $gap) {
+  display: grid;
+  grid-template-columns: repeat($fr, 1fr);
+  gap: $gap;
+}
+@mixin font($weight, $size, $height) {
+  font-weight: $weight;
+  font-size: $size;
+  line-height: $height;
+  vertical-align: middle;
+  letter-spacing: 0%;
+}
+@mixin box($width, $height, $radius, $bg, $color, $br) {
+  min-width: $width;
+  height: $height;
+  border-radius: $radius;
+  background-color: $bg;
+  color: $color;
+  border: $br;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: black;
+  font-family: "Nova Square" sans-serif;
+  color: white;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 250px;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.navhead {
+  background: url(./images/background\ \(3\).png) no-repeat center center/cover;
+  width: 100%;
+  height: 1031px;
+}
+a {
+  @include font(500, 18px, 28px);
+  text-transform: capitalize;
+  text-decoration: none;
+  color: white;
+}
+h4 {
+  @include font(500, 18px, 21px);
+}
+h5 {
+  @include font(400, 14px, 14px);
+}
+button {
+  width: 152.86000061035156px;
+  height: 47.75px;
+  border-radius: 46px;
+  background-color: $btn;
+  border: none;
+  color: white;
+}
+h1 {
+  @include font(500, 181px, 181px);
+  font-style: Bold;
+  text-align: center;
+  font-style: italic;
+}
+h3 {
+  @include font(400, 40px, 40px);
+  vertical-align: middle;
+}
+.marquee {
+  overflow: hidden;
+  width: 100%;
+}
+.marquee .track {
+  display: flex;
+  width: -moz-max-content;
+  width: max-content;
+  animation: scroll 15s linear infinite;
+}
+.marquee .track img {
+  width: 100%;
+  max-width: 1200px;
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-800px);
+  }
+}
+#car {
+  position: absolute;
+  top: 135px;
+  left: 20%;
+}
+.cards {
+  @include grid(4, 30px);
+  padding: 100px 250px;
+  background-color: $card;
+  .card {
+    @include box(333px, 433px, 16px, black, white, none);
+    @include flex(center, center, 20px);
+    flex-direction: column;
+    text-align: center;
+    padding: 40px;
+    h3 {
+      @include font((700), 20px, 30px);
+    }
+    .cmids {
+      @include flex(center, center, 50px);
+    }
+  }
+}
